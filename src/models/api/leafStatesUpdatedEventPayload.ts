@@ -10,6 +10,8 @@ import type { LeafState } from './leafState'
 export type LeafStatesUpdatedEventPayload = {
   /** Unique identifier for the interrogation */
   interrogationId: string
+  /** Collect mode, always CAWI for questionnaire-web-ui */
+  mode: 'CAWI'
   /** Array of leaf state objects */
   leafStates: LeafState[]
 }

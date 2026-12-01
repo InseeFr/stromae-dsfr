@@ -9,6 +9,8 @@ import type { LeafStatesUpdatedEventPayload } from './leafStatesUpdatedEventPayl
 import type { LeafStatesUpdatedEventType } from './leafStatesUpdatedEventType'
 
 export interface LeafStatesUpdatedEvent {
-  type: LeafStatesUpdatedEventType
+  correlationId: string
+  aggregateType: 'QUESTIONNAIRE'
+  eventType: LeafStatesUpdatedEventType
   payload: LeafStatesUpdatedEventPayload
 }

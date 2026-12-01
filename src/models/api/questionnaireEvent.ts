@@ -9,6 +9,8 @@ import type { QuestionnaireEventPayload } from './questionnaireEventPayload'
 import type { QuestionnaireEventType } from './questionnaireEventType'
 
 export interface QuestionnaireEvent {
-  type: QuestionnaireEventType
+  correlationId: string
+  eventType: QuestionnaireEventType
+  aggregateType: 'QUESTIONNAIRE'
   payload: QuestionnaireEventPayload
 }

@@ -11,5 +11,5 @@ export type LeafStatesUpdatedEventType =
 
 // eslint-disable-next-line @typescript-eslint/no-redeclare
 export const LeafStatesUpdatedEventType = {
-  LEAF_STATES_UPDATED: 'LEAF_STATES_UPDATED',
+  LEAF_STATES_UPDATED: 'QUESTIONNAIRE_LEAF_STATES_UPDATED',
 } as const

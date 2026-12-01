@@ -257,12 +257,20 @@ export function Orchestrator(props: OrchestratorProps) {
       getMultimode: getMultimode,
     },
   )
-  useEvents(interrogation, getCurrentArticulationState, pageTag, getChangedData)
+  const eventHook = useEvents(
+    interrogation,
+    getCurrentArticulationState,
+    pageTag,
+    getChangedData,
+  )
 
   /** For validating the questionnaire, it tries to put a `VALIDATED` stateData with the `endPage` */
   const validateQuestionnaire = async () => {
     if (mode === MODE_TYPE.COLLECT) {
       assert(interrogation.stateData !== undefined)
+
+      // events are only enabled with multimode, `eventHook` is undefined otherwise
+      await eventHook?.triggerValidatedEvent()
 
       return await props.updateDataAndStateData({
         stateData: {

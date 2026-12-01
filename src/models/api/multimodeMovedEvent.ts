@@ -9,6 +9,8 @@ import type { MultimodeMovedEventPayload } from './multimodeMovedEventPayload'
 import type { MultimodeMovedEventType } from './multimodeMovedEventType'
 
 export interface MultimodeMovedEvent {
-  type: MultimodeMovedEventType
+  correlationId: string
+  eventType: MultimodeMovedEventType
+  aggregateType: 'QUESTIONNAIRE'
   payload: MultimodeMovedEventPayload
 }

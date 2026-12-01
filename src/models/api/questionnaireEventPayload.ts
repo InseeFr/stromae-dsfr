@@ -9,4 +9,6 @@
 export type QuestionnaireEventPayload = {
   /** Unique identifier for the interrogation */
   interrogationId: string
+  /** Collect mode, always CAWI for questionnaire-web-ui */
+  mode: 'CAWI'
 }

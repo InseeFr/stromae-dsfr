@@ -7,6 +7,26 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Added question mark in the submit answer modal title
+
+## [2.13.1](https://github.com/InseeFr/stromae-dsfr/releases/tag/2.13.1) - 2026-11-30
+
+### Added
+
+- multimode: send a `QUESTIONNAIRE_VALIDATED` event when the respondent validates the questionnaire (a failure of the events API does not block the validation)
+
+### Changed
+
+- multimode: align events with the events API contract, each event now has an `eventType`, a `correlationId`, an `aggregateType` (`QUESTIONNAIRE`) and a `mode` (`CAWI`) in its payload
+- multimode: leaf states event renamed to `QUESTIONNAIRE_LEAF_STATES_UPDATED`
+
+### Fixed
+
+- multimode: typo in multimode events type (`MUTLIMODE_*` instead of `MULTIMODE_*`)
+- multimode: sending the `QUESTIONNAIRE_UPDATED` event no longer resets the changed data, which could prevent collected data from being saved on page change
+
 ## [2.13.0](https://github.com/InseeFr/stromae-dsfr/releases/tag/2.13.0) - 2026-11-25
 
 ### Changed

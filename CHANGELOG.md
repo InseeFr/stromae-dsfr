@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Fixed
+
+- Fixed critical & high CVEs on dependencies
+
 ## [2.13.2](https://github.com/InseeFr/stromae-dsfr/releases/tag/2.13.2) - 2026-12-01
 
 ### Fixed

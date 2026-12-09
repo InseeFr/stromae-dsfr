@@ -21,7 +21,7 @@ importers:
     dependencies:
       '@codegouvfr/react-dsfr':
         specifier: ^1.35.0
-        version: 1.35.0
+        version: 1.36.2
       '@emotion/react':
         specifier: ^11.13.3
         version: 11.14.0(@types/react@19.3.0)(react@19.2.8)(supports-color@7.2.0)
@@ -339,8 +339,8 @@ packages:
   '@cacheable/utils@2.5.0':
     resolution: {integrity: sha512-buipgOVDkkPXNR5+xBpDw7Zk2n1EvU7qBJCNUcL7rhQ//kfpOXPAvQ511Os0vpLYJ1pZnvudNytkQt2hst3wqA==}
 
-  '@codegouvfr/react-dsfr@1.35.0':
-    resolution: {integrity: sha512-m6sWK/0MVi1JR63ZxHqHyc50rlESSv3XQLaAWs5XONj3fmIohgxzoPTZDbMPgnK4sm3ioW+iOmsltIO7SfbCoQ==}
+  '@codegouvfr/react-dsfr@1.36.2':
+    resolution: {integrity: sha512-KzMYfIZBrHE6nONLFwtYC8aeAIfkmUfqBOqF2SD9d80rhJRyjC/u5Ric0oUUDlJ2EOi+um6LxdoFL4JJAApybQ==}
     hasBin: true
     peerDependencies:
       '@gouvfr/dsfr-chart': ^1.0.0
@@ -2800,6 +2800,7 @@ packages:
   glob@13.0.6:
     resolution: {integrity: sha512-Wjlyrolmm8uDpm/ogGyXZXb1Z+Ca2B8NbJwqBVg0axK9GbBeoS7yGV6vjXnYdGm6X53iehEuxxbyiKp8QmN4Vw==}
     engines: {node: 18 || 20 || >=22}
+    deprecated: Old versions of glob are not supported, and contain widely publicized security vulnerabilities, which have been fixed in the current version. Please update. Support for old versions may be purchased (at exorbitant rates) by contacting i@izs.me
 
   globals@17.13.0:
     resolution: {integrity: sha512-RwMTC61u7hrG3ZJMkZQOK4JLJrKS8QtoTii63EmWvFXHqycY9FObBJQCbsLxSO8kjKhWE5kV1GC+Vb1g3RI0Zg==}
@@ -4445,7 +4446,7 @@ snapshots:
       hashery: 1.5.1
       keyv: 5.6.0
 
-  '@codegouvfr/react-dsfr@1.35.0':
+  '@codegouvfr/react-dsfr@1.36.2':
     dependencies:
       tsafe: 1.8.12
       yargs-parser: 21.1.1
